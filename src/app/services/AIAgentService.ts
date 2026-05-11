@@ -6,7 +6,7 @@ import { GoogleGenAI } from '@google/genai';
 })
 export class AIAgentService {
   // WARNING: In a production app, never hardcode API keys in frontend code.
-  private readonly API_KEY = 'AIzaSyDkVMor-yGgUc53TTt8QFpgNzvKwK-vCLI';
+  private readonly API_KEY = '<API_KEY>';
   private ai = new GoogleGenAI({ apiKey: this.API_KEY });
 
   async helloWorld(prompt: string): Promise<string | undefined> {
